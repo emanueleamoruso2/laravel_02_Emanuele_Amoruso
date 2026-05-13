@@ -2,3 +2,47 @@ body{
     font-size: 20px;
     font-weight: 700;
 }
+
+.nav-link{
+    color: white;
+    text-shadow: 2px 2px 5px red,-2px -2px 5px red;
+}
+
+.logo{
+    width: 100px;
+    padding: 0px;
+    margin: 0px;
+}
+
+.navbar{
+    padding-bottom: 0px;
+    padding-top: 0px;
+}
+
+.container-custom{
+    padding-left: 0px;
+}
+
+.background{
+    background-image: linear-gradient( rgba(20,20,20,0.7),
+    rgba(50,70,80,0.7)),url('https://picsum.photos/2000');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* .foto{
+    width: 100px;
+    height: 100px;
+} */
+
+.card{
+    min-height: 35vh;
+}
+
+.testo-circuito{
+color: red;
+font-weight: 800;
+font-size: 40px;
+}
