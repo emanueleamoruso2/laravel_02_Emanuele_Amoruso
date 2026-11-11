@@ -16,7 +16,7 @@ class PublicController extends Controller{
         return view('Home');
     }
 
-    function GetArticle(){
+    function GetArticles(){
         return view('Circuiti',['circuito'=>$this->arr]);
     }
 

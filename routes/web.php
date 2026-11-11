@@ -12,9 +12,9 @@ use \App\Http\Controllers\PublicController;
 // Pagina di dettaglio;
 // Pushare tutto online con nome laravel_03_nome_cognome.
 
-Route::get('/Homepage',[PublicController::class,'GetHome'])->name('Homepage');
+Route::get('/',[PublicController::class,'GetHome'])->name('Homepage');
 
-Route::get('/Articoli',[PublicController::class,'GetArticle'])->name('Articoli');
+Route::get('/Articoli',[PublicController::class,'GetArticles'])->name('Articoli');
 
 Route::get('/Dettaglio-Circuito/{name}',[PublicController::class,
 'GetDetail'])->name('circuitodetail');
